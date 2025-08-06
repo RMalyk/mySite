@@ -25,16 +25,18 @@ p {
 	padding: 0;
 	border: 0;
 	vertical-align: baseline;
+	line-height: 1;
 }
 
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-	letter-spacing: 0.5px;
-}
+
+//h1,
+//h2,
+//h3,
+//h4,
+//h5,
+//h6 {
+//	letter-spacing: 0.5px;
+//}
 
 ol,
 ul,
@@ -62,7 +64,16 @@ button {
 	outline: none;
 }
 
+.wrapper_global {
+	max-width: 1250px;
+	width: 100%;
+	padding: 0 15px;
+	margin: 0 auto;
+	//position: relative;
+	//z-index: 10;
+}
 
+//=======================================================
 .container {
 	display: block;
 	position: relative;

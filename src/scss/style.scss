@@ -1,4 +1,5 @@
 @import "libs/_normalize";
+@import "libs/_slick";
 
 @import "base/_fonts";
 @import "base/_variables";
@@ -9,7 +10,7 @@
 @import "partials/_header";
 @import "partials/_footer";
 
-//@import "blocks/local_teams_section";
+@import "blocks/_hero_section";
 
 //@import "blocks/people-page/_main__section";
 //@import "blocks/people-page/_people-content";
